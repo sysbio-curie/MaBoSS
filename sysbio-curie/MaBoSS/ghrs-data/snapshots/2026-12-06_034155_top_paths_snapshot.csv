@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/sysbio-curie/MaBoSS,9,5
+/sysbio-curie/MaBoSS/actions,5,1
+/sysbio-curie/MaBoSS/deployments/github-pages,2,1
+/sysbio-curie/MaBoSS/actions/runs/40015403578,1,1
+/sysbio-curie/MaBoSS/actions/runs/40015403664,1,1
+/sysbio-curie/MaBoSS/actions/runs/40015403664/job/130556006617,1,1
+/sysbio-curie/MaBoSS/actions/runs/40015403664/job/130556084009,1,1
+/sysbio-curie/MaBoSS/blob/master/docker-compose.yml,1,1
+/sysbio-curie/MaBoSS/commits/master,1,1
+/sysbio-curie/MaBoSS/tree/master/tutorial/MaBoSS-2.0,1,1
