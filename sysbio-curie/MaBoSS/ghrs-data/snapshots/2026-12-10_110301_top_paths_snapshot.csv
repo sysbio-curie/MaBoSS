@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/sysbio-curie/MaBoSS/actions,5,1
+/sysbio-curie/MaBoSS,4,2
+/sysbio-curie/MaBoSS/actions/runs/40015403578,1,1
+/sysbio-curie/MaBoSS/actions/runs/40015403664,1,1
+/sysbio-curie/MaBoSS/actions/runs/40015403664/job/130556006617,1,1
+/sysbio-curie/MaBoSS/actions/runs/40015403664/job/130556084009,1,1
+/sysbio-curie/MaBoSS/blob/43236c0ec6e6801a8d97502a7cd2de4636b4b917/docker-compose.yml,1,1
+/sysbio-curie/MaBoSS/blob/9eb00b2050f579101115d51ffc755b12fee566d2/docker-compose.yml,1,1
+/sysbio-curie/MaBoSS/blob/f4c0b05b149d336a196707777a854b0562a9745c/docker-compose.yml,1,1
+/sysbio-curie/MaBoSS/blob/master/README.md,1,1
